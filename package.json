@@ -1,0 +1,17 @@
+{
+  "name": "acp-manager",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Unified GUI manager for ACP-compatible CLI agents (local + SSH)",
+  "scripts": {
+    "dev": "pnpm --filter @acp-manager/desktop dev",
+    "build": "pnpm --filter @acp-manager/core build && pnpm --filter @acp-manager/desktop build",
+    "build:win": "pnpm --filter @acp-manager/core build && pnpm --filter @acp-manager/desktop build:win",
+    "pack:win": "pnpm --filter @acp-manager/desktop pack:win",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
